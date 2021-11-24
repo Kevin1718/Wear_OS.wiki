@@ -1,0 +1,2 @@
+Welcome to the Wear_OS wiki!
+Wear OS (también conocido como Wear OS by Google, y anteriormente conocido como Android Wear) es el sistema operativo para dispositivos corporales (wearables) basado en Android que Google presentó a la sociedad el 18 de marzo de 2014. El sistema en sí está pensado para ser utilizado en relojes inteligentes (smartwatches), pulseras inteligentes (smartbands), y cualquier otro dispositivo wearable que pueda surgir en el futuro.
