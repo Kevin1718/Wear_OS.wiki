@@ -1,0 +1,2 @@
+El objetivo principal de este objetivo es poder realizar de manera adecuada aplicaciones para poder ser 
+utilizadas dentro de los dispositivos móviles inteligentes como accesorios, ya sean relojes de cualquier tipo.
